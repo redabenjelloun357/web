@@ -1,0 +1,67 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #161513;
+}
+
+.Experience{
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    letter-spacing: 8%;
+    color:#1373D1;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+.experience_cards img{
+   width:34px;
+   height:32px;
+
+}
+
+
+.google1, .apple1, .meta1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+}
+.experience_cards h5{
+    font-size: 30px;
+    color:white;
+    gap: -100px;
+}
+
+
+.experience_cards span{
+    font-size: 15px;
+    color:rgba(132, 145, 160, 1);
+;
+}
+
+.experience_cards{
+    margin-bottom: 300px;
+    margin-left: 160px;
+    margin-right: 150px; ;
+}
+.google, .apple, .meta{
+    font-weight: 100;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    font-style: light;
+    text-align: justify;
+}
+.experience_cards p{
+    color:rgba(132, 145, 160, 1);
+}
+.enfant{
+    display:flex;
+    align-items:center;
+    gap:10px
+}
